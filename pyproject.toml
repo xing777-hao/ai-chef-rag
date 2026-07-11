@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-chef-rag"
+version = "0.1.0"
+description = "A multimodal AI chef agent with a local recipe RAG knowledge base"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "alibabacloud-oss-v2>=1.2.4",
+    "fastapi>=0.128.0",
+    "langchain>=1.2.3",
+    "langchain-chroma>=1.0.0",
+    "langchain-openai>=1.1.0",
+    "langchain-tavily>=0.2.17",
+    "langchain-text-splitters>=1.0.0",
+    "langgraph>=1.1.0",
+    "langgraph-checkpoint-sqlite>=3.0.3",
+    "python-dotenv>=1.2.1",
+    "uvicorn>=0.40.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*", "scripts*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

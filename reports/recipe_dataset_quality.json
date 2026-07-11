@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "grain": "one row per complete recipe",
+  "row_count": 300,
+  "unique_recipe_ids": 300,
+  "unique_titles": 300,
+  "category_distribution": {
+    "热菜": 80,
+    "炖烧": 45,
+    "汤羹": 50,
+    "蒸菜": 35,
+    "凉菜": 35,
+    "主食": 55
+  },
+  "method_distribution": {
+    "炒": 80,
+    "炖烧": 45,
+    "煮汤": 50,
+    "蒸": 35,
+    "凉拌": 35,
+    "炒饭": 15,
+    "煮面": 15,
+    "煮粥": 10,
+    "盖饭": 10,
+    "煎饼": 5
+  },
+  "flavor_distribution": {
+    "咸鲜": 127,
+    "酸辣": 1,
+    "鱼香": 2,
+    "酱香": 43,
+    "酸甜": 2,
+    "咸甜": 1,
+    "清鲜": 84,
+    "香辣": 1,
+    "酸香": 34,
+    "清甜": 1,
+    "咖喱": 3,
+    "麻辣": 1
+  },
+  "difficulty_distribution": {
+    "简单": 220,
+    "中等": 80
+  },
+  "average_ingredients_per_recipe": 6.83,
+  "average_steps_per_recipe": 5.15,
+  "recipes_with_allergen_labels": 266,
+  "recipes_with_safety_notes": 300,
+  "automated_checks": {
+    "required_fields": true,
+    "primary_key_uniqueness": true,
+    "title_uniqueness": true,
+    "ingredient_uniqueness_within_recipe": true,
+    "contiguous_steps": true,
+    "time_consistency": true,
+    "main_ingredient_step_coverage": true,
+    "risk_based_safety_notes": true
+  },
+  "errors": [],
+  "limitations": [
+    "内容通过结构和规则校验，但尚未完成专业厨师逐道试做。",
+    "用量按2人份家常场景设计，实际火力、锅具和食材大小会影响结果。",
+    "过敏原字段用于提示，不能替代包装标签和医疗建议。"
+  ],
+  "evaluation_case_count": 100
+}

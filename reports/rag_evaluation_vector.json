@@ -1,0 +1,52 @@
+{
+  "status": "completed",
+  "case_count": 100,
+  "metrics": {
+    "recall_at_1": 0.95,
+    "recall_at_3": 0.99,
+    "recall_at_5": 1.0,
+    "mrr": 0.9725,
+    "no_result_rate": 0.0
+  },
+  "score_range": {
+    "minimum": 0.512485,
+    "maximum": 0.885695
+  },
+  "segments": {
+    "主食": {
+      "cases": 18,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    },
+    "凉菜": {
+      "cases": 12,
+      "recall_at_5": 1.0,
+      "mrr": 0.9583
+    },
+    "汤羹": {
+      "cases": 17,
+      "recall_at_5": 1.0,
+      "mrr": 0.9706
+    },
+    "炖烧": {
+      "cases": 15,
+      "recall_at_5": 1.0,
+      "mrr": 0.9167
+    },
+    "热菜": {
+      "cases": 27,
+      "recall_at_5": 1.0,
+      "mrr": 0.9815
+    },
+    "蒸菜": {
+      "cases": 11,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    }
+  },
+  "failed_case_count": 0,
+  "failed_cases": [],
+  "mode": "vector",
+  "dataset": "knowledge\\recipes\\recipes.jsonl",
+  "evaluation_set": "knowledge\\evaluation\\recipe_retrieval_eval.jsonl"
+}
